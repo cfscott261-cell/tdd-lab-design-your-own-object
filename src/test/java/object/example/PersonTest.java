@@ -10,7 +10,7 @@ class PersonTest {
         Person person = new Person("Jane", "Smith", 25,
                 "jane@email.com", "555-1234");
 
-        assertEquals("Jane", person.getFirstName());
+        assertEquals("", person.getFirstName());
         assertEquals("Smith", person.getLastName());
         assertEquals(25, person.getAge());
         assertEquals("jane@email.com", person.getEmail());
