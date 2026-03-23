@@ -39,7 +39,7 @@ public class GymMembershipTest {
             membership.setMemberName("u");
 
             // Assert
-            assertEquals("o", membership.getMemberName());
+            assertEquals("u", membership.getMemberName());
         }
 
         @Test
